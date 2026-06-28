@@ -1,0 +1,322 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(18, 24, 32);
+    color: white;
+    line-height: 1.5;
+}
+
+header {
+    background-color: rgb(12, 17, 23);
+    border-bottom: 4px solid rgb(0, 224, 84);
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+
+nav ul li a {
+    display: block;
+    padding: 14px 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+}
+
+nav ul li a:hover {
+    background-color: rgb(0, 224, 84);
+    color: rgb(12, 17, 23);
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+section {
+    padding: 28px 0px;
+}
+
+h1 {
+    color: rgb(0, 224, 84);
+    font-size: 30px;
+    margin: 14px 0px 10px;
+}
+
+h2 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: rgb(255, 128, 0);
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.fonte {
+    color: rgb(176, 190, 202);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hero {
+    background-color: rgb(27, 38, 51);
+    border-bottom: 1px solid rgb(48, 62, 78);
+}
+
+.hero img {
+    border-radius: 6px;
+    border: 3px solid rgb(44, 56, 70);
+}
+
+.hero-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.hero-texto {
+    max-width: 680px;
+}
+
+.hero-texto p {
+    font-size: 17px;
+}
+
+.poster-linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.poster-linha img {
+    height: 210px;
+    object-fit: cover;
+    object-position: top;
+    box-shadow: 0px 12px 22px rgba(0, 0, 0, 0.35);
+}
+
+.destaques,
+.recursos,
+.valores {
+    background-color: rgb(18, 24, 32);
+}
+
+.destaques .container,
+.recursos .container,
+.valores .container {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.destaques .container > div,
+.recursos .container > div,
+.valores .container > div {
+    background-color: rgb(31, 42, 56);
+    padding: 16px;
+    border-radius: 6px;
+    border: 1px solid rgb(48, 62, 78);
+}
+
+.destaques img,
+.recursos img {
+    height: 320px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 14px;
+}
+
+.chamada,
+.intro,
+.historia,
+.informacoes,
+.formulario,
+.tabela {
+    background-color: rgb(24, 32, 43);
+}
+
+.duas-colunas {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.botao,
+form button {
+    display: inline-block;
+    background-color: rgb(255, 128, 0);
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 18px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao:hover,
+form button:hover {
+    background-color: rgb(0, 224, 84);
+    color: rgb(12, 17, 23);
+}
+
+summary {
+    color: rgb(0, 224, 84);
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+details p {
+    margin-top: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(31, 42, 56);
+}
+
+th,
+td {
+    border: 1px solid rgb(68, 82, 99);
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: rgb(0, 224, 84);
+    color: rgb(12, 17, 23);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: rgb(31, 42, 56);
+    padding: 16px;
+    border-radius: 6px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid rgb(68, 82, 99);
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+footer {
+    background-color: rgb(12, 17, 23);
+    border-top: 4px solid rgb(0, 224, 84);
+    padding: 24px;
+    text-align: center;
+}
+
+footer p {
+    margin: 0px;
+}
+
+@media screen and (min-width: 768px) {
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    nav ul li a {
+        padding: 18px 24px;
+    }
+
+    .container {
+        max-width: 1200px;
+    }
+
+    section {
+        padding: 42px 0px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .destaques .container,
+    .recursos .container,
+    .valores .container {
+        flex-direction: row;
+    }
+
+    .destaques .container > div,
+    .recursos .container > div,
+    .valores .container > div {
+        width: 33.33%;
+    }
+
+    .duas-colunas {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 36px;
+    }
+
+    .hero img {
+        height: auto;
+        object-fit: cover;
+    }
+
+    .hero-layout {
+        display: grid;
+        grid-template-columns: 1fr 1.1fr;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .hero-texto p {
+        font-size: 19px;
+    }
+
+    .poster-linha {
+        gap: 16px;
+    }
+
+    .poster-linha img {
+        height: 410px;
+    }
+
+    .destaques img,
+    .recursos img {
+        height: 360px;
+    }
+}
